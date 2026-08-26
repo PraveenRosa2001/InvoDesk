@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add this to your tailwind config to customize print behavior */
+@layer utilities {
+    @media print {
+      .invoice {
+        @apply max-w-full p-4 border-none;
+      }
+  
+      .invoice-header,
+      .invoice-body,
+      .invoice-footer {
+        @apply block mb-0;
+      }
+  
+      .table-row {
+        @apply block mb-2;
+      }
+  
+      .table-header {
+        @apply hidden;
+      }
+  
+      .table-row div {
+        @apply inline-block w-full mb-1;
+      }
+  
+      .print-button {
+        @apply hidden;
+      }
+
+      /* Hide unnecessary elements */
+  .hidden-print {
+    display: none !important;
+  }
+
+  /* Show only the invoice */
+  .print-only {
+    display: block !important;
+  }
+
+  /* General print styling */
+  body {
+    background: white;
+    color: black;
+  }
+}
+
+/* Hide default browser stepper arrows from number inputs */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* Hides browser default header and footer */
+body {
+  margin: 0;
+}
+
+/* Specific elements to hide */
+header, footer {
+  display: none;
+}
+}
+    
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}

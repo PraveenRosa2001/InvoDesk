@@ -1,0 +1,64 @@
+.invoice {
+    width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #333;
+  }
+  
+  .click-to-edit {
+    text-align: center;
+    color: #1995AD;
+    cursor: pointer;
+  }
+  
+  .invoice-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  
+  .company-info, .invoice-details, .billing-info, .totals, .notes {
+    margin-bottom: 10px;
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .table-row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .table-header {
+    font-weight: bold;
+    background-color: #f9f9f9;
+  }
+  
+  .table-row div {
+    padding: 8px;
+    flex: 1;
+  }
+  
+  .table-row div:first-child {
+    flex: 3;
+  }
+  
+  .totals p, .notes p {
+    margin: 0;
+  }
+  
+  .notes {
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+  }
+  
